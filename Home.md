@@ -1,0 +1,32 @@
+**[Homepage App](https://eyeseetea.github.io/home-page-app)** is a DHIS2 Web Application part of [EyeSeeTea's DHIS2 Suite](https://eyeseetea.com/dhis2-apps/) for bulk modification of sharing settings for DHIS2.  
+  
+  
+![homepage_demo](https://github.com/EyeSeeTea/home-page-app/assets/108925044/092f990d-c89c-4ea5-bf72-00c985afc98e)
+
+# Installation
+
+Homepage App can be installed on any existing DHIS2 instance. It is installed using the built-in App Manager. You can download it from the [DHIS2 App Hub](https://apps.dhis2.org/user/app/88283141-b2b4-45d0-bfe8-61dfdc946781). Once you have the zip file on your computer, please visit the "App Management" app on your DHIS2 instance and upload the file you just downloaded.
+
+Once the upload finishes, you will be able to access the Bulk Load app from the applications menu, which can be found in the search bar.
+
+
+## Installing updates
+
+To update your Bulk Load application, please visit the "App Management" app on your DHIS2 instance and upload the latest file from the releases page on GitHub.
+
+You can check if the application you have installed on your instance is up to date by comparing the version number. For example, 3.3.1 is newer than 3.0.0, and 3.1.0 is newer than 2.0.1. (Numbers are incremental and denote a majorversion.minorversion.patch versioning)
+
+# General Aspects
+
+## Developed by
+
+[EyeSeeTea](https://eyeseetea.com/) (EST) is a Spanish technological consulting company. EST's main mission is to make technology useful for human development through science and non-profit organizations. The EST staff is composed of engineers and computer scientists with a wide array of experience in biological science, telecommunications and cooperation for development.
+
+## Supported by
+
+Homepage App is sustainable thanks to the partners for which we build customized DHIS2 solutions. It has been funded by Samaritan's Purse and WHO to support countries in strengthening the collection and use of health data through DHIS2. Also, the WHO Integrated Data Platform (WIDP), where several WHO departments and units share a dedicated hosting and maintenance provided by EyeSeeTea, back some specific new features. The Long Term Agreement EyeSeeTea holds with WHO for this maintenance includes maintenance of this application, ensuring that it will always work at least with the last version of WIDP. We are passionate about both DHIS2 and open source, so giving back to the community through dedicated open-source development is and will always be part of EyeSeeTea’s commitment.
+
+You can also [support our work through a one-time contribution or becoming a regular github sponsor](https://github.com/sponsors/EyeSeeTea).
+DHIS2 Versions
+
+This application has been specifically developed for DHIS2 versions 2.35-2.40.
