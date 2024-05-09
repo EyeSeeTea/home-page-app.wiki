@@ -27,6 +27,7 @@ You can check if the application you have installed on your instance is up to da
 Homepage App is sustainable thanks to the partners for which we build customized DHIS2 solutions. It has been funded by Samaritan's Purse and WHO to support countries in strengthening the collection and use of health data through DHIS2. Also, the WHO Integrated Data Platform (WIDP), where several WHO departments and units share a dedicated hosting and maintenance provided by EyeSeeTea, back some specific new features. The Long Term Agreement EyeSeeTea holds with WHO for this maintenance includes maintenance of this application, ensuring that it will always work at least with the last version of WIDP. We are passionate about both DHIS2 and open source, so giving back to the community through dedicated open-source development is and will always be part of EyeSeeTea’s commitment.
 
 You can also [support our work through a one-time contribution or becoming a regular github sponsor](https://github.com/sponsors/EyeSeeTea).
-DHIS2 Versions
+
+## DHIS2 Versions
 
 This application has been specifically developed for DHIS2 versions 2.35-2.40.
