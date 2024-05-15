@@ -16,13 +16,20 @@ To update your Bulk Load application, please visit the "App Management" app on y
 
 You can check if the application you have installed on your instance is up to date by comparing the version number. For example, 3.3.1 is newer than 3.0.0, and 3.1.0 is newer than 2.0.1. (Numbers are incremental and denote a majorversion.minorversion.patch versioning)
 
-#Features
+# Features
+
+## Settings
+
+To start using Homepage App, click on the settings icon on the top left
+
+![image](https://github.com/EyeSeeTea/home-page-app/assets/108925044/5943eb08-d543-494c-8a80-197907e51459)
 
 ## Google Analytics 4 Support 
 
 You can track your visits using GA4. Just go to settings and add the code
 
-![image](https://github.com/EyeSeeTea/home-page-app/assets/108925044/5943eb08-d543-494c-8a80-197907e51459)
+![analytics](https://github.com/EyeSeeTea/home-page-app/assets/108925044/2e1aa553-78f6-40b6-8930-cc9106dd29ff)
+
 
 
 # General Aspects
