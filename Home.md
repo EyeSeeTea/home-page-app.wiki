@@ -1,7 +1,7 @@
 **[Homepage App](https://eyeseetea.github.io/home-page-app)** is a DHIS2 Web Application part of [EyeSeeTea's DHIS2 Suite](https://eyeseetea.com/dhis2-apps/) for bulk modification of sharing settings for DHIS2.  
   
   
-![homepage_demo](https://github.com/EyeSeeTea/home-page-app/assets/108925044/092f990d-c89c-4ea5-bf72-00c985afc98e)
+![homepage_demo](https://github.com/EyeSeeTea/home-page-app/assets/108925044/6d4e7484-607a-498f-8285-d7eddac1e60b)
 
 # Installation
 
