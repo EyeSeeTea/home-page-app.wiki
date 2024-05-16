@@ -17,6 +17,7 @@ Once the upload finishes, you will be able to access the HomePage app from the a
   <a href="https://www.youtube.com/watch?v=2XYclHVLKrI&t=1931s"><img width="600" src="https://github.com/EyeSeeTea/home-page-app/assets/108925044/daf68b75-3eba-4aa9-b3eb-88e96ab390b3" alt="youtube presentation screenshot"></a>
 </div>
 
+Presentation of HomePage App during the 2023 DHIS2 App Competition. You can watch a brief presentation of the application and a short demo by Nacho Foche, EyeSeeTea's Director. 
 
 # Features
 
