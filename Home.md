@@ -6,14 +6,14 @@
 
 Homepage App can be installed on any existing DHIS2 instance. It is installed using the built-in App Manager. You can download it from the [DHIS2 App Hub](https://apps.dhis2.org/user/app/88283141-b2b4-45d0-bfe8-61dfdc946781). Once you have the zip file on your computer, please visit the "App Management" app on your DHIS2 instance and upload the file you just downloaded.
 
-Once the upload finishes, you will be able to access the Bulk Load app from the applications menu, which can be found in the search bar.
+Once the upload finishes, you will be able to access the HomePage app from the applications menu, which can be found in the search bar.
 
+# Presentation and Demo Video
 
-## Installing updates
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=2XYclHVLKrI&t=1931s"><img width="600" src="https://github.com/EyeSeeTea/home-page-app/assets/108925044/daf68b75-3eba-4aa9-b3eb-88e96ab390b3" alt="youtube presentation screenshot"></a>
+</div>
 
-To update your Bulk Load application, please visit the "App Management" app on your DHIS2 instance and upload the latest file from the releases page on GitHub.
-
-You can check if the application you have installed on your instance is up to date by comparing the version number. For example, 3.3.1 is newer than 3.0.0, and 3.1.0 is newer than 2.0.1. (Numbers are incremental and denote a majorversion.minorversion.patch versioning)
 
 # Features
 
