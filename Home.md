@@ -39,15 +39,39 @@ Click on the plus icon on the bottom right and choose "landing page". Then you c
 
 ![landing_website](https://github.com/EyeSeeTea/home-page-app/assets/108925044/0078a6c2-53cf-43a9-b945-236c4f80c766)
 
-## How to import a landing page
+## How to export and import a landing page
 
-Click on the settings icon on the right and choose "import landing page". Then you have to select the zip that was created during a previous export.
+Once you create a page, you can easily export it to another DHIS2 instance. 
+
+To export it, select the landing page and click on the three dots menu to the right. You will see the option "export landing page". On clicking, a zip will be downloaded to your computer.
+
+To import it into a new instance, just click on the settings icon on the right and choose "import landing page". Then you have to select the zip that was created during a previous export. In a few seconds, you will have your landing page available. 
 
 ![import](https://github.com/EyeSeeTea/home-page-app/assets/108925044/86a4ae2b-a726-411b-a4ac-fc346967e185)
 
 ![landing_imported](https://github.com/EyeSeeTea/home-page-app/assets/108925044/f434d22d-bccf-4b2a-a81d-7157d9cfa31e)
 
 ## How to import translations
+
+You can easily add translations for your landing page using json files. For instance, to add a Spanish translation to an English website, you first would download the translations file. Select the landing page and click on the three dots menu to the right. You will see the option "export translation". On clicking, a zip will be downloaded to your computer. When you unzip it, you will have the json files.
+
+The English JSON file will look something like this:
+
+`{`
+    `"CGe1P6i8hb6-name": "Landing Page Test 1",`
+    `"CGe1P6i8hb6-title": "Landing Page Test 1",`
+    `"CGe1P6i8hb6-content": "Hello World!\n\nThis is my first website!\n\n![](https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExeDMzcnBvN3ZqOW8yemV2bTZmZ2w4azZsc2RiY3prbTVqeXN0NDlmbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/heIX5HfWgEYlW/giphy.gif)"`
+`}`
+
+Then you have to create the translated version: 
+
+`{`
+    `"CGe1P6i8hb6-name": "Página Test 1",`
+    `"CGe1P6i8hb6-title": "Página Test 1",`
+    `"CGe1P6i8hb6-content": "Hola mundo!\n\nThis is my first website!\n\n![](https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExeDMzcnBvN3ZqOW8yemV2bTZmZ2w4azZsc2RiY3prbTVqeXN0NDlmbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/heIX5HfWgEYlW/giphy.gif)"`
+`}`
+
+Then, select the landing page and click on the three dots menu to the right. You will see the option "import translation". On clicking, upload the file you just created and then select from the menu the associated language.
 
 ![spanish](https://github.com/EyeSeeTea/home-page-app/assets/108925044/b58ba183-f957-48be-bbba-1272953ee12a)
 
