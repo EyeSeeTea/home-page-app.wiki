@@ -35,17 +35,21 @@ You can track your visits using GA4. Just go to settings and add the code
 
 ## How to create a landing page 
 
+Click on the plus icon on the bottom right and choose "landing page". Then you can select different options and add the content through a very intuitive interface. 
+
 ![landing_website](https://github.com/EyeSeeTea/home-page-app/assets/108925044/0078a6c2-53cf-43a9-b945-236c4f80c766)
 
 ## How to import a landing page
+
+Click on the settings icon on the right and choose "import landing page". Then you have to select the zip that was created during a previous export.
+
+![import](https://github.com/EyeSeeTea/home-page-app/assets/108925044/86a4ae2b-a726-411b-a4ac-fc346967e185)
 
 ![landing_imported](https://github.com/EyeSeeTea/home-page-app/assets/108925044/f434d22d-bccf-4b2a-a81d-7157d9cfa31e)
 
 ## How to import translations
 
 ![spanish](https://github.com/EyeSeeTea/home-page-app/assets/108925044/b58ba183-f957-48be-bbba-1272953ee12a)
-
-
 
 # General Aspects
 
