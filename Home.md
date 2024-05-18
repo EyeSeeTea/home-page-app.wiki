@@ -1,5 +1,7 @@
 **[Homepage App](https://eyeseetea.github.io/home-page-app)** is a DHIS2 Web Application part of [EyeSeeTea's DHIS2 Suite](https://eyeseetea.com/dhis2-apps/). It is an innovative and user-friendly solution for creating customized landing pages within your DHIS2-based instance. It streamlines the development process by providing a wiki-style editor that allows for easy organization and editing of content. This powerful tool was inspired by [Training App](https://eyeseetea.github.io/training-app-blessed/), which took home top honors at the 2021 DHIS2 Annual Conference.
 
+This app allows to provide direct links to DHIS2 applications and the fully customizable landing pages can work on a per-user/group basis.
+
 
 <p align="center">
   <img src="https://github.com/EyeSeeTea/home-page-app/assets/108925044/6d4e7484-607a-498f-8285-d7eddac1e60b">
