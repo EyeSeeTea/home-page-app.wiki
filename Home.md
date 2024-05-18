@@ -33,6 +33,20 @@ You can track your visits using GA4. Just go to settings and add the code
 
 ![analytics](https://github.com/EyeSeeTea/home-page-app/assets/108925044/2e1aa553-78f6-40b6-8930-cc9106dd29ff)
 
+## How to create a landing page 
+
+![landing_website](https://github.com/EyeSeeTea/home-page-app/assets/108925044/0078a6c2-53cf-43a9-b945-236c4f80c766)
+
+## How to import a landing page
+
+![landing_imported](https://github.com/EyeSeeTea/home-page-app/assets/108925044/f434d22d-bccf-4b2a-a81d-7157d9cfa31e)
+
+## How to import translations
+
+![spanish](https://github.com/EyeSeeTea/home-page-app/assets/108925044/b58ba183-f957-48be-bbba-1272953ee12a)
+
+
+
 # General Aspects
 
 ## Developed by
