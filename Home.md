@@ -35,6 +35,8 @@ You can track your visits using GA4. Just go to settings and add the code
 
 ![analytics](https://github.com/EyeSeeTea/home-page-app/assets/108925044/2e1aa553-78f6-40b6-8930-cc9106dd29ff)
 
+It can also capture click actions as Google Analytics page view events
+
 ## How to create a landing page 
 
 Click on the plus icon on the bottom right and choose "landing page". Then you can select different options and add the content through a very intuitive interface. 
