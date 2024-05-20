@@ -49,7 +49,7 @@ If you are on the setting page, click on the top left arrow. It should go to htt
 
 ![landing_pages_homepage](https://github.com/EyeSeeTea/home-page-app/assets/108925044/2a6549f8-8928-4c4c-8b17-0363e24374fe)
 
- 
+Each landing page can have different sharing settings for different users. Only allowed users will see the corresponding landing pages. when there is only one available page for one user, the user will be redirected to this landing page.
 
 ## How to export and import a landing page
 
