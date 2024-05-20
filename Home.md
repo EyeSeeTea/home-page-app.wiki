@@ -25,7 +25,7 @@ Presentation of HomePage App during the 2023 DHIS2 App Competition. You can watc
 
 ## Settings
 
-To start using Homepage App, click on the settings icon on the top left
+To start using Homepage App, click on the settings icon on the top left. It should go to http://your_instance.com/api/apps/Homepage-App/index.html#/settings
 
 ![settings](https://github.com/EyeSeeTea/home-page-app/assets/108925044/5529de38-1b9b-47d1-a25c-fae788300e84)
 
@@ -40,6 +40,14 @@ You can track your visits using GA4. Just go to settings and add the code
 Click on the plus icon on the bottom right and choose "landing page". Then you can select different options and add the content through a very intuitive interface. 
 
 ![landing_gif](https://github.com/EyeSeeTea/home-page-app/assets/108925044/461fcbc4-08a3-4af4-a5f9-74f3e8e1915f)
+
+## How to see the landing pages
+
+If you are on the setting page, click on the top left arrow. It should go to http://your_instance.com/api/apps/Homepage-App/index.html#/ where you will see a display with all the available landing pages. Clicking on any of them will take you to the corresponding site. 
+
+![landing_pages_homepage](https://github.com/EyeSeeTea/home-page-app/assets/108925044/2a6549f8-8928-4c4c-8b17-0363e24374fe)
+
+ 
 
 ## How to export and import a landing page
 
